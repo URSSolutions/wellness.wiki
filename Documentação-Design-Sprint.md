@@ -22,7 +22,7 @@ Procuramos definir os fluxos principais da aplicação que deveriam ser desenhad
 ## Divergência de soluções
 Desenhamos e pedimos para nosso cliente desenhar como idealiza os fluxos de usuário e profissional dentro da aplicação, nessa etapa buscamos a divergência de ideias em relação ao que a aplicação deve ser ao seu final. Segue os artefatos referentes:
 
-![Fluxo feito pelo cliente](https://i.imgur.com/undefined.jpg)
+![Fluxo feito pelo cliente](https://i.imgur.com/ahdvZXj.jpg)
 
 ![Fluxo feito pelo membro do time (Felipe)](https://i.imgur.com/2QzabEG.png)
 
