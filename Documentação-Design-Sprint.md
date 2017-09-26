@@ -1,6 +1,14 @@
-# Documentação referente as etapas do Design Sprint
+# Documentação referente as etapas do Design Sprint aplicadas no projeto
 
-## Entendimento do problema
+O design sprint é dividido em cinco etapas e seguimos as mesmas trazendo para o nosso contexto do projeto. Sendo elas: 
+
+1. Entendimento do problema
+2. Divergência de soluções
+3. Decisão
+4. Prototipagem
+5. Validação
+
+## 1.Entendimento do problema
 Na etapa de entendimento do problema conversamos com nosso cliente a respeito do que era a proposta do projeto, procuramos buscar o entendimento, resultando no conhecimento de que: 
 
 **Precisamos criar uma plataforma que possa conectar pessoas interessadas em realizar dietas acompanhadas e profissionais qualificados para fazer este monitoramento.**
@@ -34,6 +42,9 @@ _Fluxo feito pelo membro do time (Caique)_
 ## Decisão
 
 Nesta etapa após, analisar os desenhos que foram feitos na etapa anterior, nos reunimos para decidir e alinhas as expectativas gerias do que será o sistema, juntando parte dos desenhedos que foram feitos buscando um fluxo ideal. Como etapa final da parte de pensamentos inicias, discussões e definições da solução do problema temos como artefato o desenho a seguir:
+
+![Desenho da solução final](https://i.imgur.com/FVFbJwe.png)
+_Desenho da solução final_
 
 ## Prototipagem
 Nesta etapa é onde as coisas se tornaram mais concretas em questão de produto, é onde o protótipo foi feito. Agora a ideia que foi traçada e já definida como o ideal até o momento ganha um protótipo navegável o qual demostra melhor o que é esperado do sistema ao final do projeto:
