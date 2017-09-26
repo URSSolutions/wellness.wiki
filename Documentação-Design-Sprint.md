@@ -27,3 +27,16 @@ Desenhamos e pedimos para nosso cliente desenhar como idealiza os fluxos de usu�
 ![Fluxo feito pelo membro do time (Felipe)](https://i.imgur.com/2QzabEG.png)
 
 ![Fluxo feito pelo membro do time (Caique)](blob:https://imgur.com/4253c2c3-e0cc-49c6-87db-d553f2cf6898)
+
+## Decisão
+
+Nesta etapa após, analisar os desenhos que foram feitos na etapa anterior, nos reunimos para decidir e alinhas as expectativas gerias do que será o sistema, juntando parte dos desenhedos que foram feitos buscando um fluxo ideal. Como etapa final da parte de pensamentos inicias, discussões e definições da solução do problema temos como artefato o desenho a seguir:
+
+## Prototipagem
+Nesta etapa é onde as coisas se tornaram mais concretas em questão de produto, é onde o protótipo foi feito. Agora a ideia que foi traçada e já definida como o ideal até o momento ganha um protótipo navegável o qual demostra melhor o que é esperado do sistema ao final do projeto:
+
+### Telas do protótipo
+![Telas do protótipo](https://i.imgur.com/QFvdviD.png)
+
+### Protótipo navegável
+![Gif Animado mostrando o protótipo](https://media.giphy.com/media/3ohhwndQuL2RTvVKnK/giphy.gif)
