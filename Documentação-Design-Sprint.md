@@ -26,7 +26,7 @@ Desenhamos e pedimos para nosso cliente desenhar como idealiza os fluxos de usu√
 
 ![Fluxo feito pelo membro do time (Felipe)](https://i.imgur.com/2QzabEG.png)
 
-![Fluxo feito pelo membro do time (Caique)](blob:https://imgur.com/4253c2c3-e0cc-49c6-87db-d553f2cf6898)
+![Fluxo feito pelo membro do time (Caique)](https://imgur.com/4253c2c3-e0cc-49c6-87db-d553f2cf6898)
 
 ## Decis√£o
 
