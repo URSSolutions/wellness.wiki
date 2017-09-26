@@ -23,10 +23,13 @@ Procuramos definir os fluxos principais da aplicação que deveriam ser desenhad
 Desenhamos e pedimos para nosso cliente desenhar como idealiza os fluxos de usuário e profissional dentro da aplicação, nessa etapa buscamos a divergência de ideias em relação ao que a aplicação deve ser ao seu final. Segue os artefatos referentes:
 
 ![Fluxo feito pelo cliente](https://i.imgur.com/ahdvZXj.jpg)
+_Fluxo feito pelo cliente_
 
 ![Fluxo feito pelo membro do time (Felipe)](https://i.imgur.com/2QzabEG.png)
+_Fluxo feito pelo membro do time (Felipe)_
 
-![Fluxo feito pelo membro do time (Caique)](https://imgur.com/4253c2c3-e0cc-49c6-87db-d553f2cf6898)
+![Fluxo feito pelo membro do time (Caique)](https://i.imgur.com/QyUQWbz.png)
+_Fluxo feito pelo membro do time (Caique)_
 
 ## Decisão
 
